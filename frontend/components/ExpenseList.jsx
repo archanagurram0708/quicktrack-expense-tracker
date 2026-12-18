@@ -164,7 +164,6 @@ const ExpenseList = ({ onEditComplete }) => {
             return matchesSearch && matchesCategory;
           })
           .map(renderExpenseItem)
-        )
       ) : (
         <p>No expenses found.</p>
       )}
